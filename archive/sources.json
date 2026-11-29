@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "file": "HPM09.csv.gz",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPM09/CSV/1.0/en",
+      "rows": 20880,
+      "csvSha256": "c2a8f5334356f747c586044b94e1ca7f33889ba24f107b81f0662bc19aa851a5"
+    },
+    {
+      "file": "HPM05.csv.gz",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPM05/CSV/1.0/en",
+      "rows": 607824,
+      "csvSha256": "83a4581e268687ad171a5e5a6cfcca7e07d7ba5327f41fc45e8d8fabbb5cc914"
+    }
+  ]
+}
