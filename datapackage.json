@@ -58,8 +58,8 @@
           { "name": "dwelling_type", "type": "string", "description": "all, houses or apartments. CSO imputes the dwelling type in roughly one case in four, so the house and apartment splits are estimates." },
           { "name": "volume", "type": "integer", "description": "Number of dwellings bought by households at market prices, new and existing, filed in the month." },
           { "name": "value_eur_million", "type": "number", "description": "Total value of those purchases, in millions of euro." },
-          { "name": "mean_price_eur", "type": "number", "description": "Mean sale price in euro (value divided by volume). Empty when volume is 0." },
-          { "name": "median_price_eur", "type": "number", "description": "Median sale price in euro: half the purchases were above it and half below. Empty when volume is 0. A single month's median; CSO's headline median is over 12 months (table HPM07, not included)." }
+          { "name": "mean_price_eur", "type": "number", "description": "Mean price in euro for purchases filed in the month, as published by CSO. It may differ from the published total value divided by volume because the total value is rounded to 0.1 million euro. Empty when volume is 0." },
+          { "name": "median_price_eur", "type": "number", "description": "Median price in euro for purchases whose stamp-duty returns were filed in the month: at least half the transaction prices are at or below it and at least half at or above it. Empty when volume is 0. This is a single filing-month median; CSO's headline median covers 12 months (table HPM07, not included)." }
         ],
         "primaryKey": ["date", "region", "dwelling_type"]
       }

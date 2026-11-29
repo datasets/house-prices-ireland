@@ -1,12 +1,12 @@
-Irish residential property prices from the Central Statistics Office (CSO), month by month. The main file is CSO's Residential Property Price Index (RPPI) from January 2005, base year 2015 = 100, for all residential properties, houses and apartments, nationally, in Dublin and outside Dublin, plus house indices for the four Dublin areas and seven regions outside Dublin from 2010. The second file gives the number, total value, mean and median price of homes bought by households at market prices each month from January 2010, by region, county and dwelling type. Both come from Revenue stamp duty returns. Latest month: September 2026 (published 18 November 2026).
+Irish residential property prices from the Central Statistics Office (CSO), month by month. The main file is CSO's Residential Property Price Index (RPPI) from January 2005, base year 2015 = 100, for all residential properties, houses and apartments, nationally, in Dublin and outside Dublin, plus house indices for the four Dublin areas and seven regions outside Dublin from 2010. The second file gives the number, total value, mean and median price of market-based household purchases, grouped by the month the stamp-duty return was filed with Revenue, from January 2010, by region, county and dwelling type; the filing month is not necessarily the month of sale. Both come from Revenue stamp duty returns. Latest month: September 2026 (published 18 November 2026).
 
 ## What stands out
 
-Irish property prices are well past their boom peak. In September 2026 the national RPPI stood at 210.5 (2015 = 100), 28.7% above its April 2007 peak of 163.6 and 2.87 times its March 2013 trough of 73.4, a rise of 186.8%. Between the peak and the trough prices fell by 55.1%. The index first passed its 2007 peak in July 2022, and September 2026 is the highest value since the series began in 2005.
+Irish property prices are well past their boom peak. In September 2026 the national RPPI stood at 210.5 (2015 = 100), 28.7% above its April 2007 peak of 163.6 and 2.87 times its March 2013 trough of 73.4, a rise of 186.9% according to CSO (186.8% when calculated from the rounded indices). Between the peak and the trough prices fell by 55.1%. The index first passed its 2007 peak in July 2022, and September 2026 is the highest value since the series began in 2005. July–September 2026 RPPI figures are provisional.
 
-Dublin has risen less: its index (179.8) is 12.4% above its February 2007 peak, against 32.2% outside Dublin (242.9 against 183.7 in May 2007). The median price of a home bought by a household and filed with Revenue in September 2026 was €415,000 nationally, against €140,000 in March 2013.
+Dublin has risen less: in September 2026, Dublin's RPPI was 179.8 (2015 = 100), 12.4% above its February 2007 peak of 160.0. Outside Dublin, the index was 242.9, 32.2% above its May 2007 peak of 183.7. July–September 2026 RPPI figures are provisional. The national median price for market-based household purchases whose stamp-duty returns were filed in September 2026 was €415,000, against €140,000 for March 2013 filings.
 
-These are CSO's figures recomputed from the published, rounded index; CSO's own release (probably using unrounded values) gives the rise from the 2013 trough as 186.9%. The latest three months are provisional.
+Calculations from the published, rounded indices give rises from the respective 2013 troughs of 186.8% nationally and 204.4% outside Dublin. CSO reports 186.9% and 204.2%, respectively; these differences are consistent with rounding of the published index levels. We use CSO's published percentage where available. July–September 2026 RPPI figures are provisional.
 
 ## Data
 
@@ -21,12 +21,12 @@ These are CSO's figures recomputed from the published, rounded index; CSO's own 
 `data/household-purchases.csv`: one row per month, area and dwelling type (CSO table HPM05), January 2010 to September 2026, 42 areas x 3 dwelling types, 25,326 rows.
 
 - `date`: the month the stamp duty return was filed with the Revenue Commissioners (CSO "Filings"), written as its first day. This is not the month of sale. CSO: "Filing statistics only represent administrative activity. However, filing statistics are not subject to revision". CSO also publishes the same figures by month of sale ("Executions"), which are definitive but revised for 12 months; they are not included here.
-- `region`: `National` (CSO's "All"), one of CSO's eight RPPI regions (Border Excluding Louth, Midland, West, Dublin, Mid-East including Louth, Mid-West including South Tipperary, South-East excluding South Tipperary, South-West) or one of the counties and cities within them, named as CSO names them. The regions sum to National and the counties to their region.
-- `dwelling_type`: `all`, `houses` or `apartments`. Houses plus apartments equal all.
-- `volume`: number of dwellings bought by households at market prices (new and existing).
+- `region`: `National` (CSO's "All"), one of CSO's eight RPPI regions (Border Excluding Louth, Midland, West, Dublin, Mid-East including Louth, Mid-West including South Tipperary, South-East excluding South Tipperary, South-West) or one of the counties and cities within them, named as CSO names them. Dwelling counts for the regions sum to National, and county/city counts sum to their region; means and medians are not additive.
+- `dwelling_type`: `all`, `houses` or `apartments`. House and apartment counts sum to all; their published total values may differ from the all-dwellings total because of rounding.
+- `volume`: number of dwellings bought by households at market prices (new and existing) whose stamp-duty returns were filed in the month.
 - `value_eur_million`: their total value, in millions of euro.
-- `mean_price_eur`: value divided by volume, in euro.
-- `median_price_eur`: the median price, in euro. Empty, with the mean, in the 435 rows where no dwellings were bought (small counties, apartments).
+- `mean_price_eur`: CSO's mean price in euro. It represents total value divided by dwelling count, but may differ from a calculation using `value_eur_million`, which is rounded to €0.1 million.
+- `median_price_eur`: the median price, in euro, of purchases whose stamp-duty returns were filed in the month. Empty, with the mean, in the 435 apartment rows with zero dwellings recorded in that month's filings.
 
 ## Caveats
 
