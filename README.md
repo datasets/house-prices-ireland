@@ -1,4 +1,4 @@
-Irish house prices are almost 30% above their 2007 boom peak, after more than halving in the crash; the typical home bought in September 2026 cost €415,000. Monthly prices from Ireland's Central Statistics Office since 2005, for the country, Dublin and the regions, with sale counts and median prices by county.
+Irish house prices are almost 30% above their 2007 boom peak, after more than halving in the crash; the typical price paid for a home is now €415,000. Monthly prices from Ireland's Central Statistics Office since 2005, for the country, Dublin and the regions, with sale counts and median prices by county.
 
 ## What stands out
 
