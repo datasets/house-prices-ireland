@@ -1,4 +1,4 @@
-Irish residential property prices from the Central Statistics Office (CSO), month by month. The main file is CSO's Residential Property Price Index (RPPI) from January 2005, base year 2015 = 100, for all residential properties, houses and apartments, nationally, in Dublin and outside Dublin, plus house indices for the four Dublin areas and seven regions outside Dublin from 2010. The second file gives the number, total value, mean and median price of market-based household purchases, grouped by the month the stamp-duty return was filed with Revenue, from January 2010, by region, county and dwelling type; the filing month is not necessarily the month of sale. Both come from Revenue stamp duty returns. Latest month: September 2026 (published 18 November 2026).
+Irish house prices are almost 30% above their 2007 boom peak, after more than halving in the crash; the typical home bought in September 2026 cost €415,000. Monthly prices from Ireland's Central Statistics Office since 2005, for the country, Dublin and the regions, with sale counts and median prices by county.
 
 ## What stands out
 
