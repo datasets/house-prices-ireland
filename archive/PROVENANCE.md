@@ -1,5 +1,7 @@
 # Provenance
 
+This file describes the first download, on 29 November 2026. The monthly job has refreshed the files since.
+
 Publisher: Central Statistics Office (CSO), Ireland. All files retrieved on 2026-11-29 by `scripts/fetch.mjs` (data tables; `--pages` for the two web pages) with the User-Agent `datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`. The CSO API needs no key and accepted this User-Agent.
 
 | File | URL | Notes |
